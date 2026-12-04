@@ -2,6 +2,13 @@
 
 Cada mudança relevante vira uma versão numerada. Para desfazer, volte ao arquivo da versão anterior.
 
+## v011 — menu de navegação, Dados estatísticos em abas, Metodologia e histórico B3 v4
+- Menu em abas no topo das três páginas: Ranking fundamentalista, Dados estatísticos e Metodologia (o link antigo no cabeçalho foi removido).
+- Dados estatísticos agora tem sub-abas: Universo, Gráfico por ativo (com seletor de ticker e comparação com BOVA11 e SMAL11), Proventos (próximas datas-com, pagos recentes e maiores DY) e Qualidade dos dados.
+- Nova página Metodologia: leitura das colunas, política de valuation (lida do politica.json), ajuste de preços, fontes, limitações e este histórico de versões.
+- Histórico B3 v4: quedas coletivas de mercado (8 ou mais ativos com salto de 40% ou mais no mesmo dia, como 26/10/2026) são mantidas como variação real e não viram desdobramento; proventos com segunda tentativa, composição de units (ON + PN), tickers antigos usam a empresa sucessora e Yahoo Finance como reserva para ETFs (SMAL11, BOVA11) e lacunas; novos arquivos historico/proventos-agenda.json e historico/qualidade.json.
+- Arquivos: index.html, estatisticas.html, metodologia.html, historico.md e o conteúdo novo de .github/workflows/historico-b3.yml.
+
 ## v010 — página de estatísticas, universo movido e preço ajustado por proventos
 - Nova página estatisticas.html: tabela do universo (movida da página principal) com retornos, volatilidade e DY; gráfico por ativo com períodos escolhidos (1M a Máx e datas livres), comparação com o BOVA11, retorno por ano, últimos proventos e saltos de preço.
 - A página principal perde a tabela do universo, ganha o link para as estatísticas e deixa de mostrar a data fixa de 30/10 (a data vem do prices.json).
