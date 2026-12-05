@@ -1,5 +1,5 @@
 ```
-== Historico B3 com preco ajustado por proventos (v4) 2026-12-04 ==
+== Historico B3 com preco ajustado por proventos (v4) 2026-12-05 ==
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2015.ZIP | linhas aproveitadas: 23329
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2016.ZIP | linhas aproveitadas: 23940
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2017.ZIP | linhas aproveitadas: 24774
@@ -11,9 +11,9 @@ OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2022.ZIP | linhas 
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2023.ZIP | linhas aproveitadas: 36320
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2024.ZIP | linhas aproveitadas: 37225
 OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2025.ZIP | linhas aproveitadas: 37377
-OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2026.ZIP | linhas aproveitadas: 34855
+OK https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2026.ZIP | linhas aproveitadas: 35006
 Linhas do historico diario da brapi acrescentadas apos o ultimo dia da B3: 10
-Proventos por fonte: {'B3': 155, 'Yahoo Finance': 4} | falhas de API na B3: 0
+Proventos por fonte: {'Yahoo Finance': 4, 'B3': 155} | falhas de API na B3: 0
 Ativos do universo sem nenhum provento encontrado: 2 ONCO3, ORVR3
    ONCO3: empresa B3 = ONCOCLINICAS | motivo = sem eventos para a classe | classes devolvidas = []
    ORVR3: empresa B3 = ORIZON | motivo = sem eventos para a classe | classes devolvidas = []
@@ -22,7 +22,7 @@ Ativos do universo sem nenhum provento encontrado: 2 ONCO3, ORVR3
 
 Tickers com historico: 152 | sem nenhum dado: 0 
 Series emendadas pelo ticker anterior: ALOS3<-ALSC3, AXIA3<-ELET3, AZZA3<-ARZZ3, B3SA3<-BVMF3, EMBJ3<-EMBR3, ISAE4<-TRPL4, MBRF3<-MRFG3, MOTV3<-CCRO3, RIAA3<-GUAR3, TIMS3<-TIMP3, VBBR3<-BRDT3, YDUQ3<-ESTC3
-Historico curto (<8 anos): 43 AMER3(5.4a), ARML3(5.3a), ASAI3(5.8a), AUAU3(0.9a), AURE3(4.7a), BHIA3(3.2a), BLAU3(5.6a), BMGB4(7.0a), BMOB3(5.8a), BRAV3(2.2a), CEAB3(7.1a), CMIN3(5.8a), COGN3(7.1a), CURY3(6.2a), CXSE3(5.6a), DESK3(5.4a), DXCO3(5.3a), GGPS3(5.6a), GMAT3(6.1a), IGTI11(5.0a), INTB3(5.8a), JALL3(5.8a), LAND3(5.3a), LJQQ3(6.3a), LOGG3(7.9a), LWSA3(6.8a), MATD3(5.6a), MDNE3(6.8a), MTRE3(6.8a), ONCO3(5.3a), ORVR3(5.8a), PGMN3(6.2a), RAIZ4(5.3a), RDOR3(6.0a), RECV3(5.6a), SAUD3(0.6a), SBFG3(5.7a), SIMH3(6.2a), SMFT3(5.4a), TASA4(7.1a), TTEN3(5.4a), VAMO3(5.8a), VIVA3(7.1a)
+Historico curto (<8 anos): 43 AMER3(5.4a), ARML3(5.3a), ASAI3(5.8a), AUAU3(0.9a), AURE3(4.7a), BHIA3(3.2a), BLAU3(5.6a), BMGB4(7.0a), BMOB3(5.8a), BRAV3(2.2a), CEAB3(7.1a), CMIN3(5.8a), COGN3(7.1a), CURY3(6.2a), CXSE3(5.6a), DESK3(5.4a), DXCO3(5.3a), GGPS3(5.6a), GMAT3(6.1a), IGTI11(5.0a), INTB3(5.8a), JALL3(5.8a), LAND3(5.3a), LJQQ3(6.3a), LOGG3(7.9a), LWSA3(6.8a), MATD3(5.6a), MDNE3(6.8a), MTRE3(6.8a), ONCO3(5.3a), ORVR3(5.8a), PGMN3(6.3a), RAIZ4(5.3a), RDOR3(6.0a), RECV3(5.6a), SAUD3(0.6a), SBFG3(5.7a), SIMH3(6.2a), SMFT3(5.4a), TASA4(7.1a), TTEN3(5.4a), VAMO3(5.8a), VIVA3(7.1a)
 Proventos aplicados no ajuste: 3970
 Desdobramentos/grupamentos aplicados: 61 | saltos reais mantidos fora de eventos coletivos: 20
    aplicado: AMER3 2024-11-14 grupamento 3:1 fator 2.801
@@ -133,16 +133,16 @@ VALIDACAO DAS QUEDAS COLETIVAS (mesma data, 8 ou mais ativos com salto de 40% ou
      DXCO3 -40% (dia seguinte -1%)
 
 Efeito do ajuste (retorno 12 meses bruto x ajustado) e DY 12m:
-   PETR4: bruto +28.4% | ajustado +38.7% | DY 12m 7.2% | proventos: B3
-   ITUB4: bruto -0.5% | ajustado +7.6% | DY 12m 7.8% | proventos: B3
-   BBAS3: bruto -29.7% | ajustado -27.5% | DY 12m 3.7% | proventos: B3
-   VALE3: bruto -13.3% | ajustado -6.3% | DY 12m 9.7% | proventos: B3
-   TAEE11: bruto -8.7% | ajustado -1.5% | DY 12m 7.9% | proventos: B3
-   KLBN11: bruto -10.7% | ajustado -6.3% | DY 12m 5.7% | proventos: Yahoo Finance
-   ABEV3: bruto +16.8% | ajustado +24.2% | DY 12m 5.3% | proventos: Yahoo Finance
-   CURY3: bruto -32.2% | ajustado -21.2% | DY 12m 15.6% | proventos: Yahoo Finance
-   SMAL11: bruto -9.6% | ajustado -9.6% | DY 12m 0.0% | proventos: nenhum
-   BOVA11: bruto +8.1% | ajustado +8.1% | DY 12m 0.0% | proventos: nenhum
+   PETR4: bruto +29.0% | ajustado +39.2% | DY 12m 7.2% | proventos: B3
+   ITUB4: bruto +0.2% | ajustado +8.4% | DY 12m 7.8% | proventos: B3
+   BBAS3: bruto -30.8% | ajustado -28.7% | DY 12m 3.7% | proventos: B3
+   VALE3: bruto -12.0% | ajustado -4.8% | DY 12m 9.6% | proventos: B3
+   TAEE11: bruto -10.0% | ajustado -2.8% | DY 12m 8.0% | proventos: B3
+   KLBN11: bruto -12.0% | ajustado -7.7% | DY 12m 5.8% | proventos: Yahoo Finance
+   ABEV3: bruto +18.4% | ajustado +25.8% | DY 12m 5.2% | proventos: Yahoo Finance
+   CURY3: bruto -33.6% | ajustado -22.8% | DY 12m 15.9% | proventos: Yahoo Finance
+   SMAL11: bruto -10.8% | ajustado -10.8% | DY 12m 0.0% | proventos: nenhum
+   BOVA11: bruto +7.9% | ajustado +7.9% | DY 12m 0.0% | proventos: nenhum
 
 == Fim ==
 ```
