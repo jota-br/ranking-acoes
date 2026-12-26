@@ -129,7 +129,7 @@
   "SBSP3": 27.57,
   "SEER3": 11.89,
   "SHUL4": 3.95,
-  "SIMH3": 7.97,
+  "SIMH3": 5.69,
   "SLCE3": 17.1,
   "SMFT3": 19.87,
   "SMTO3": 16.7,
@@ -153,13 +153,8 @@
   "WEGE3": 47.09,
   "YDUQ3": 9.96
  },
- "pendentes": {
-  "SIMH3": {
-   "valor": 5.69,
-   "data": "2026-12-24"
-  }
- },
+ "pendentes": {},
  "alertas": [
-  "SIMH3: variacao de -29% NAO aceita ainda (preco mantido); sera aceita se se repetir na proxima leitura"
+  "SIMH3: variacao de -29% confirmada em duas leituras; preco aceito"
  ]
 }
